@@ -75,7 +75,7 @@ export default function ContactPage() {
           <div className="overflow-hidden rounded-2xl border border-hairline bg-surface">
             <iframe
               title="BMW Fin-Invest registered office location"
-              src="https://www.google.com/maps?q=10th+Floor,+Poddar+Point,+113+Park+Street,+Kolkata+700016&output=embed"
+              src="https://www.google.com/maps?q=113+Park+Street,+Kolkata,+West+Bengal+700016,+India&output=embed"
               className="h-full min-h-[420px] w-full"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

@@ -163,7 +163,7 @@ export default function PrivacyPolicyPage() {
                 <br />
                 Registered Office
                 <br />
-                {site.registeredOffice}, West Bengal, India
+                {site.registeredOffice}
                 <br />
                 Email
                 <br />

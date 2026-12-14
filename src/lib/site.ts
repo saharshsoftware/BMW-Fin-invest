@@ -2,7 +2,7 @@ export const site = {
   brandName: "BMW Fin-Invest",
   legalName: "BMW FIN-INVEST PRIVATE LIMITED",
   registeredOffice:
-    "10th Floor, Poddar Point, Block-A, 113, Park Street, Kolkata – 700016",
+    "113 Park Street, Kolkata, West Bengal - 700016, India",
   gstin: "10AADCS5140D1Z3",
   rbiRegistrationNumber: "B-05.05626 dated 17 Oct 2003",
   rbiRegistration:
